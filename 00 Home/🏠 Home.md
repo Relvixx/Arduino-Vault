@@ -76,7 +76,7 @@ Start here to review or rebuild any project.
 ### 📋 Revision Path
 Quick review before an exam or build session.
 
-- [[Concept Index]] — jump to any topic directly
+- [[📚 Concept Index|Concept Index]] — jump to any topic directly
 - [[Best Practices]] — engineering habits checklist
 - [[Mistakes and Corrections Log]] — what went wrong and why
 - [[Glossary]] — term definitions
