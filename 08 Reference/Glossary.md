@@ -472,6 +472,6 @@ Direct use: `Wire.begin()`, `Wire.beginTransmission()`, `Wire.write()`.
 
 ## Related Notes
 
-- [[Concept Index]]
+- [[📚 Concept Index|Concept Index]]
 - [[Best Practices]]
 - [[Arduino Functions Reference]]
